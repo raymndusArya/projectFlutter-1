@@ -3,12 +3,12 @@ import 'package:flutter/material.dart';
 class HistoryPage extends StatelessWidget {
   const HistoryPage({super.key});
 
-  static const Color bgColor = Color(0xFF2B2B2B);
+  static const Color bgColor = Color.fromARGB(255, 0, 0, 0);
 
   @override
   Widget build(BuildContext context) {
     return Scaffold(
-      backgroundColor: const Color.fromRGBO(43, 43, 43, 1),
+      backgroundColor: const Color.fromARGB(255, 0, 0, 0),
       appBar: AppBar(
         title: Text("History Page"),
         centerTitle: true,

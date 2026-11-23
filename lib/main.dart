@@ -14,7 +14,7 @@ class MyApp extends StatelessWidget {
   Widget build(BuildContext context) {
     return GetMaterialApp(
       title: 'Belajar Flutter Raymundus Arya',
-      initialRoute: Routes.loginPageClone,
+      initialRoute: Routes.navMenu,
       debugShowCheckedModeBanner: false,
       theme: ThemeData(fontFamily: 'SFUI'),
       getPages: Routes.myPages,

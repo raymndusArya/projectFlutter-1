@@ -7,6 +7,7 @@ import 'package:project1/pages/list_makanan_page.dart';
 import 'package:project1/pages/detail_makanan_pages.dart';
 import 'package:project1/pages/main_menu_page.dart';
 import 'package:project1/pages/login_page_clone.dart';
+import 'package:project1/pages/nav_menu_page.dart';
 
 class Routes {
   static String registration = "/registration";
@@ -17,6 +18,7 @@ class Routes {
   static const String detailMakanan = "/detail-makanan";
   static const String mainMenu = "/main-menu";
   static const String loginPageClone = "/loginClone";
+  static const String navMenu = "/navMenu";
 
   static final myPages = [
     GetPage(name: registration, page: () => RegistrationPage()),
@@ -27,6 +29,7 @@ class Routes {
     GetPage(name: detailMakanan, page: () => DetailMakananPages()),
     GetPage(name: mainMenu, page: () => MainMenuPage()),
     GetPage(name: loginPageClone, page: () => LoginPageClone()),
+    GetPage(name: navMenu, page: () => NavMenuPage()),
     
   ];
 }
