@@ -2,9 +2,9 @@ import 'dart:convert';
 
 import 'package:flutter/material.dart';
 import 'package:get/get.dart';
-import 'package:project1/pages/main_menu_page.dart';
+import 'package:belajar_flutter1/pages/main_menu_page.dart';
 import 'package:http/http.dart' as http;
-import 'package:project1/models/login_models.dart';
+import 'package:belajar_flutter1/models/login_models.dart';
 
 class LoginController extends GetxController {
   TextEditingController txtUsername = TextEditingController();

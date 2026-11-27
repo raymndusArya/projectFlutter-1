@@ -1,6 +1,6 @@
 import 'package:flutter/material.dart';
 import 'package:get/get.dart';
-import 'package:project1/routes.dart';
+import 'package:belajar_flutter1/routes.dart';
 
 void main() {
   runApp(const MyApp());
@@ -14,7 +14,7 @@ class MyApp extends StatelessWidget {
   Widget build(BuildContext context) {
     return GetMaterialApp(
       title: 'Belajar Flutter Raymundus Arya',
-      initialRoute: Routes.navMenu,
+      initialRoute: Routes.loginPageClone,
       debugShowCheckedModeBanner: false,
       theme: ThemeData(fontFamily: 'SFUI'),
       getPages: Routes.myPages,

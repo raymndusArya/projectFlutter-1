@@ -1,8 +1,8 @@
 import 'package:flutter/material.dart';
 import 'package:get/get.dart';
-import 'package:project1/controllers/main_menu_controller.dart';
-import 'package:project1/menu/history_page.dart';
-import 'package:project1/menu/home_page.dart';
+import 'package:belajar_flutter1/controllers/main_menu_controller.dart';
+import 'package:belajar_flutter1/menu/history_page.dart';
+import 'package:belajar_flutter1/menu/home_page.dart';
 
 class MainMenuPage extends StatelessWidget {
   MainMenuPage({super.key});

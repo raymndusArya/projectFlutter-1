@@ -1,6 +1,6 @@
 import 'package:flutter/material.dart';
 import 'package:get/get.dart';
-import 'package:project1/controllers/confirm_registration_controller.dart';
+import 'package:belajar_flutter1/controllers/confirm_registration_controller.dart';
 
 class ConfirmRegistrationPage extends StatelessWidget {
   ConfirmRegistrationPage({super.key});

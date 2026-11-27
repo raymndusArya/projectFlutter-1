@@ -1,5 +1,5 @@
 import 'package:flutter/material.dart';
-import 'package:project1/models/users_models.dart';
+import 'package:belajar_flutter1/models/users_models.dart';
 
 class UserDetailPage extends StatelessWidget {
   final Users user;

@@ -1,13 +1,13 @@
 import 'package:get/get.dart';
-import 'package:project1/pages/calculator_page.dart';
-import 'package:project1/pages/confirm_registration_page.dart';
-import 'package:project1/pages/registration_page.dart';
-import 'package:project1/pages/kalkulator_page.dart';
-import 'package:project1/pages/list_makanan_page.dart';
-import 'package:project1/pages/detail_makanan_pages.dart';
-import 'package:project1/pages/main_menu_page.dart';
-import 'package:project1/pages/login_page_clone.dart';
-import 'package:project1/pages/nav_menu_page.dart';
+import 'package:belajar_flutter1/pages/calculator_page.dart';
+import 'package:belajar_flutter1/pages/confirm_registration_page.dart';
+import 'package:belajar_flutter1/pages/registration_page.dart';
+import 'package:belajar_flutter1/pages/kalkulator_page.dart';
+import 'package:belajar_flutter1/pages/list_makanan_page.dart';
+import 'package:belajar_flutter1/pages/detail_makanan_pages.dart';
+import 'package:belajar_flutter1/pages/main_menu_page.dart';
+import 'package:belajar_flutter1/pages/login_page_clone.dart';
+import 'package:belajar_flutter1/pages/nav_menu_page.dart';
 
 class Routes {
   static String registration = "/registration";

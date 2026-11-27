@@ -1,6 +1,6 @@
 import 'package:get/get.dart';
 import 'package:http/http.dart' as http;
-import 'package:project1/models/users_models.dart';
+import 'package:belajar_flutter1/models/users_models.dart';
 
 class UserController extends GetxController {
   var users = <Users>[].obs;

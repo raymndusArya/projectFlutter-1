@@ -1,5 +1,5 @@
 import 'package:get/get.dart';
-import 'package:project1/models/makanan_model.dart';
+import 'package:belajar_flutter1/models/makanan_model.dart';
 
 class HomeController extends GetxController {
   final List<MakananModel> makananList = [

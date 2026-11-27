@@ -1,6 +1,6 @@
 import 'package:flutter/material.dart';
-import 'package:project1/components/custom_textfield.dart';
-import 'package:project1/components/custom_operator_button.dart';
+import 'package:belajar_flutter1/components/custom_textfield.dart';
+import 'package:belajar_flutter1/components/custom_operator_button.dart';
 
 class KalkulatorPage extends StatefulWidget {
   const KalkulatorPage({super.key});

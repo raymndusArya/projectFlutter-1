@@ -1,8 +1,8 @@
 import 'package:flutter/material.dart';
 import 'package:get/get.dart';
-import 'package:project1/components/custom_textfield.dart';
-import 'package:project1/controllers/registration_controller.dart';
-import 'package:project1/routes.dart';
+import 'package:belajar_flutter1/components/custom_textfield.dart';
+import 'package:belajar_flutter1/controllers/registration_controller.dart';
+import 'package:belajar_flutter1/routes.dart';
 
 class RegistrationPage extends StatelessWidget {
   RegistrationPage({super.key});

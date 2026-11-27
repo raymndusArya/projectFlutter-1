@@ -1,5 +1,5 @@
 import 'package:flutter/material.dart';
-import 'package:project1/components/custom_section_card.dart';
+import 'package:belajar_flutter1/components/custom_section_card.dart';
 
 class ProfilPage extends StatelessWidget {
   ProfilPage({super.key});

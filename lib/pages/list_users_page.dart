@@ -1,7 +1,7 @@
 import 'package:flutter/material.dart';
 import 'package:get/get.dart';
-import 'package:project1/controllers/users_controller.dart';
-import 'package:project1/pages/detail_users_page.dart';
+import 'package:belajar_flutter1/controllers/users_controller.dart';
+import 'package:belajar_flutter1/pages/detail_users_page.dart';
 
 class HomePage extends StatelessWidget {
   HomePage({super.key});

@@ -1,9 +1,9 @@
-import 'package:project1/menu/history_page.dart';
-import 'package:project1/menu/profil_page.dart';
-import 'package:project1/menu/home_page.dart';
+import 'package:belajar_flutter1/menu/history_page.dart';
+import 'package:belajar_flutter1/menu/profil_page.dart';
+import 'package:belajar_flutter1/menu/home_page.dart';
 import 'package:get/get.dart';
 import 'package:flutter/material.dart';
-import 'package:project1/models/nav_menu_models.dart';
+import 'package:belajar_flutter1/models/nav_menu_models.dart';
 
 class NavbarControllerX extends GetxController {
   var selectedIndex = 0.obs;

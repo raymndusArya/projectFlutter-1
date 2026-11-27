@@ -1,5 +1,5 @@
 import 'package:flutter/material.dart';
-import 'package:project1/models/makanan_model.dart';
+import 'package:belajar_flutter1/models/makanan_model.dart';
 
 class CustomMakananCard extends StatelessWidget {
   final MakananModel makanan;

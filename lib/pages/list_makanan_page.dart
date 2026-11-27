@@ -1,8 +1,8 @@
 import 'package:flutter/material.dart';
 import 'package:get/get.dart';
-import 'package:project1/controllers/list_makanan_controller.dart';
-import 'package:project1/routes.dart';
-import 'package:project1/components/custom_makanan_card.dart';
+import 'package:belajar_flutter1/controllers/list_makanan_controller.dart';
+import 'package:belajar_flutter1/routes.dart';
+import 'package:belajar_flutter1/components/custom_makanan_card.dart';
 
 class ListMakananPage extends StatelessWidget {
   ListMakananPage({super.key});

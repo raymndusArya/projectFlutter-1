@@ -1,7 +1,7 @@
 import 'package:flutter/material.dart';
 import 'package:get/get.dart';
-import 'package:project1/components/custom_textfield.dart';
-import 'package:project1/controllers/login_controller.dart';
+import 'package:belajar_flutter1/components/custom_textfield.dart';
+import 'package:belajar_flutter1/controllers/login_controller.dart';
 
 import '../components/custom_operator_button.dart';
 
